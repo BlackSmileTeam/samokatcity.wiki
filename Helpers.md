@@ -3,7 +3,7 @@
 * Military ID - 2
 * None - -1
 
-# Helpers #2 - Types s
+# Helpers #2 - Transport status type
 * In stock -1
 * During a trip - 2
 * Under repair - 3
